@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;">
+    <title>البوابة الذهبية V2 | إعداد النظام لأول مرة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .setup-container { max-width: 550px; margin: 60px auto; padding: 30px; background: #fff; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .setup-header { text-align: center; margin-bottom: 25px; }
+        .setup-header h1 { color: #d4af37; font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+        .setup-card { background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #eaeaea; margin-bottom: 20px; }
+        .setup-card h2 { font-size: 16px; margin-bottom: 15px; color: #333; display: flex; align-items: center; gap: 8px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 500; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-family: 'Tajawal', sans-serif; box-sizing: border-box; }
+        .checkbox-group { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; }
+    </style>
+</head>
+<body>
+
+<div class="setup-container">
+    <div class="setup-header">
+        <h1>إعداد البوابة الذهبية V2</h1>
+        <p>مرحباً بك في معمارية الجيل الجديد. يرجى تهيئة حساب المسؤول الأعلى لإطلاق النظام.</p>
+    </div>
+
+    <form id="setupForm">
+        <div class="setup-card">
+            <h2><span style="color:#d4af37;">✦</span> حساب المسؤول الأعلى (Super Admin)</h2>
+            <div class="form-group">
+                <label>الاسم الكامل</label>
+                <input type="text" name="full_name" required placeholder="مثال: عبد الله أحمد">
+            </div>
+            <div class="form-group">
+                <label>البريد الإلكتروني المهني</label>
+                <input type="email" name="email" required placeholder="admin@goldengate.local">
+            </div>
+            <div class="form-group">
+                <label>كلمة المرور الإستراتيجية</label>
+                <input type="password" name="password" minlength="8" required placeholder="••••••••">
+            </div>
+        </div>
+
+        <div class="setup-card">
+            <h2><span style="color:#d4af37;">✦</span> خيارات التثبيت الإضافية</h2>
+            <div class="checkbox-group">
+                <input type="checkbox" id="seedData" name="seed_data" value="1" checked>
+                <label for="seedData">حقن عينات بيانات استرشادية للمشاريع والتنبيهات (مستحسن لملء الفراغ)</label>
+            </div>
+        </div>
+
+        <p id="setupFeedback" class="form-feedback" aria-live="polite"></p>
+
+        <button type="submit" class="primary-btn" style="width: 100%; padding: 12px; font-weight: 700; margin-top: 10px;">
+            تثبيت النظام وتشغيل البوابة
+        </button>
+    </form>
+</div>
+
+<script type="module" src="assets/js/components/setup.js"></script>
+</body>
+</html>

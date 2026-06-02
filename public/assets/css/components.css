@@ -1,0 +1,62 @@
+/* components.css
+   المسؤولية: أنماط المكونات المرئية للدشبورد مثل البطاقات، القوائم، والمستجدات الحية
+   يعتمد عليه: base.css
+   تاريخ آخر تحديث: 2026-05-26
+*/
+
+.panel {
+    background: linear-gradient(180deg, rgba(17, 24, 39, 0.98), rgba(15, 23, 42, 0.95));
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(214, 175, 85, 0.12) 0%, rgba(17, 24, 39, 0.2) 100%);
+    border: 1px solid rgba(214, 175, 85, 0.2);
+}
+
+/* حالة تحميل المزامنة اللحظية الصامتة لمنع انهيار اللوحة */
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 12px;
+    color: var(--muted);
+}
+
+.loading-state i {
+    font-size: 1.8rem;
+    color: var(--gold);
+    animation: spin 1s linear infinite;
+}
+
+/* تنسيقات شبكة التوزيع الثنائية المحدثة */
+.dashboard-main-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+/* بطاقة عرض تفاصيل المشروع الفردي */
+.project-live-card {
+    padding: 18px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.project-live-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(214, 175, 85, 0.3);
+}

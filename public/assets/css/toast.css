@@ -1,0 +1,48 @@
+/* toast.css
+   المسؤولية: تنسيق إشعارات Toast ورسائل الحالة الفورية الآمنة
+   يعتمد عليه: لا يوجد
+   تاريخ آخر تحديث: 2026-05-26
+*/
+
+.toast-container {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 200;
+}
+
+.toast {
+    background: rgba(17, 24, 39, 0.98);
+    border: 1px solid var(--line);
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow);
+    color: var(--text);
+    min-width: 280px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: slideIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.toast-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+.toast-success { border-right: 4px solid var(--success); }
+.toast-danger { border-right: 4px solid var(--danger); }

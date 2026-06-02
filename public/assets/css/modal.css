@@ -1,0 +1,70 @@
+/* modal.css
+   المسؤولية: تنسيق نافذة إنشاء المشروع وإطار التحقق من الحقول الخلفية
+   يعتمد عليه: base.css
+   تاريخ آخر تحديث: 2026-05-26
+*/
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+    backdrop-filter: blur(4px);
+    transition: opacity 0.25s ease;
+}
+
+/* التحكم بالإخفاء والظهور برمجياً عبر الـ JavaScript */
+.modal-overlay.hidden {
+    display: none !important;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.modal-card {
+    width: min(580px, 100%);
+    background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 26px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: start;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 14px;
+}
+
+.icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 0;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: grid;
+    place-items: center;
+}
+
+.icon-btn:hover {
+    background: rgba(248, 113, 113, 0.2);
+    color: var(--danger);
+}
+
+/* طبقة ميكانيكية استجابة التغذية الراجعة للنموذج */
+.form-feedback {
+    margin: 12px 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--info);
+}

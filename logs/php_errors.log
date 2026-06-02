@@ -1,0 +1,68 @@
+[27-May-2026 14:24:09 Asia/Riyadh] [Golden Gate V2 Connection Error]: SQLSTATE[HY000] [1045] Access denied for user 'golden_admin'@'localhost' (using password: YES)
+[27-May-2026 14:24:19 Asia/Riyadh] [Golden Gate V2 Connection Error]: SQLSTATE[HY000] [1045] Access denied for user 'golden_admin'@'localhost' (using password: YES)
+[27-May-2026 22:45:38 Africa/Casablanca] [Project Creation Atomic Failure Pipeline]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[27-May-2026 22:48:33 Africa/Casablanca] [Project Trapped Exception Core]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[28-May-2026 15:01:57 Africa/Casablanca] [Profile View Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 15:13:14 Africa/Casablanca] [Profile View Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 15:13:36 Africa/Casablanca] [Tasks Page Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[28-May-2026 20:03:42 Africa/Casablanca] [Tasks Page Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[28-May-2026 20:03:49 Africa/Casablanca] [Profile View Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:08:18 Africa/Casablanca] [Profile View Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:11:51 Africa/Casablanca] [Profile Engine Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:12:21 Africa/Casablanca] [Profile Engine Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:12:49 Africa/Casablanca] [Profile Engine Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:15:39 Africa/Casablanca] [Golden Gate Profile Engine Core Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:15:46 Africa/Casablanca] [Golden Gate Profile Engine Core Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:18:38 Africa/Casablanca] [Tasks Page Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[28-May-2026 20:26:25 Africa/Casablanca] [Golden Gate Profile Engine Core Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:33:42 Africa/Casablanca] [Golden Gate Profile Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:35:15 Africa/Casablanca] [Golden Gate Profile Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:39:03 Africa/Casablanca] [Golden Gate Profile Structural Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:41:40 Africa/Casablanca] [Golden Gate Profile Structural Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[28-May-2026 20:43:39 Africa/Casablanca] [Golden Gate Profile Structural Error]: لم يتم العثور على ملف database.php في المسار المحتسب: C:\xampp\htdocs\v2\public../config/database.php
+[28-May-2026 20:45:13 Africa/Casablanca] PHP Warning:  require_once(C:\xampp\htdocs\v2\public../config/database.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\v2\public\profile.php on line 23
+[28-May-2026 20:45:13 Africa/Casablanca] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\v2\public../config/database.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\v2\public\profile.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\v2\public\profile.php on line 23
+[28-May-2026 20:46:26 Africa/Casablanca] [Golden Gate Profile Structural Error]: لم يتم العثور على ملف database.php في المسار المحتسب: C:\xampp\htdocs\v2\public../config/database.php
+[28-May-2026 20:49:49 Africa/Casablanca] [Golden Gate Profile Structural Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list'
+[29-May-2026 15:37:19 Africa/Casablanca] [Tasks Page Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[29-May-2026 15:37:28 Africa/Casablanca] [Tasks Page Load Pipeline Error]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'field list'
+[29-May-2026 15:39:59 Africa/Casablanca] [Golden Gate Tasks Structural Error]: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'golden_dashboard_v2.tasks' doesn't exist
+[29-May-2026 15:42:26 Africa/Casablanca] [Golden Gate Tasks Structural Error]: جدول المهام باسم `tasks` غير موجود في قاعدة البيانات الحالية. يرجى التأكد من استيراد السكيما.
+[29-May-2026 16:20:07 Africa/Casablanca] [Golden Gate Profile Structural Error]: المعرف الرقمي النشط للجلسة (#3) غير مدرج بجدول users.
+[29-May-2026 16:20:14 Africa/Casablanca] [Golden Gate Profile Structural Error]: المعرف الرقمي النشط للجلسة (#3) غير مدرج بجدول users.
+[29-May-2026 16:20:23 Africa/Casablanca] [Golden Gate Profile Structural Error]: المعرف الرقمي النشط للجلسة (#3) غير مدرج بجدول users.
+[29-May-2026 21:52:20 Africa/Casablanca] PHP Fatal error:  Uncaught Error: Undefined constant "endphp" in C:\xampp\htdocs\v2\public\tasks.php:284
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\v2\public\tasks.php on line 284
+[29-May-2026 21:52:48 Africa/Casablanca] PHP Fatal error:  Uncaught Error: Undefined constant "endphp" in C:\xampp\htdocs\v2\public\tasks.php:284
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\v2\public\tasks.php on line 284
+[29-May-2026 21:53:01 Africa/Casablanca] PHP Fatal error:  Uncaught Error: Undefined constant "endphp" in C:\xampp\htdocs\v2\public\tasks.php:284
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\v2\public\tasks.php on line 284
+[29-May-2026 23:03:20 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[29-May-2026 23:03:55 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[29-May-2026 23:04:30 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[29-May-2026 23:04:48 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[29-May-2026 23:11:37 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[29-May-2026 23:12:16 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[30-May-2026 13:15:52 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[30-May-2026 14:11:32 Africa/Casablanca] PHP Warning:  Undefined variable $lockoutMinutes in C:\xampp\htdocs\v2\src\Middleware\SecurityFilter.php on line 86
+[01-Jun-2026 23:20:15 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 374
+[01-Jun-2026 23:20:15 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 380
+[01-Jun-2026 23:20:49 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 374
+[01-Jun-2026 23:20:49 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 380
+[01-Jun-2026 23:20:56 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 374
+[01-Jun-2026 23:20:56 Africa/Casablanca] PHP Warning:  Undefined variable $taskId in C:\xampp\htdocs\v2\public\project_dashboard.php on line 380
+[02-Jun-2026 08:17:00 Africa/Casablanca] [Settings Subsystem Read Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'theme_preference' in 'field list'
+[02-Jun-2026 08:39:39 Africa/Casablanca] [Settings Subsystem Read Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'theme_preference' in 'field list'
+[02-Jun-2026 10:38:00 Africa/Casablanca] [Settings Subsystem Read Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'theme_preference' in 'field list'
+[02-Jun-2026 10:40:33 Africa/Casablanca] [System Logs Subsystem Failure]: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'golden_dashboard_v2.system_logs' doesn't exist
+[02-Jun-2026 11:33:59 Africa/Casablanca] [System Logs Subsystem Failure]: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'golden_dashboard_v2.system_logs' doesn't exist
+[02-Jun-2026 11:34:04 Africa/Casablanca] [Settings Subsystem Read Failure]: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'theme_preference' in 'field list'

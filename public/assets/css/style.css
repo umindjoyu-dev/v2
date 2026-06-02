@@ -1,0 +1,11 @@
+/* style.css
+   المسؤولية: استدعاء حزمة النمط الموديولي بالترتيب الصحيح لمنع التضارب البرمجي
+   تاريخ آخر تحديث: 2026-05-26
+*/
+
+@import url('base.css');
+@import url('layout.css');
+@import url('components.css');
+@import url('modal.css');
+@import url('toast.css');
+@import url('responsive.css');

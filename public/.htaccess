@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# حظر الوصول إلى ملفات البيئة والتكوين الحساسة
+<FilesMatch "\.(env|sql|log|md|lock)$">
+  Require all denied
+</FilesMatch>
+
+# حظر الوصول إلى مجلدات النظام المخفية
+RewriteRule ^\.env - [F,L]
+RewriteRule ^\.git - [F,L]
+RewriteRule ^config/ - [F,L]
+RewriteRule ^src/ - [F,L]
+RewriteRule ^database/ - [F,L]
+RewriteRule ^logs/ - [F,L]
+RewriteRule ^.archive/ - [F,L]
+
+# حظر الوصول إلى ملفات النسخ الاحتياطي والملفات المخفية
+RewriteRule (^|/)\. - [F,L]
+RewriteRule copy\.php$ - [F,L]

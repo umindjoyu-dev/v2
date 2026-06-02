@@ -1,0 +1,94 @@
+/* base.css
+   المسؤولية: المتغيرات الأساسية، إعادة تعيين الأنماط (reset) وحركات الأنيميشن المركزية
+   تعتمد عليه: جميع ملفات CSS الأخرى
+   تاريخ آخر تحديث: 2026-05-26
+*/
+
+:root {
+    --bg: #0d1117;
+    --panel: #111827;
+    --panel-2: #0f172a;
+    --line: rgba(255, 255, 255, 0.08);
+    --gold: #d6af55;
+    --gold-soft: rgba(214, 175, 85, 0.16);
+    --text: #f8fafc;
+    --muted: #a3b1c2;
+    --success: #34d399;
+    --warning: #f59e0b;
+    --info: #60a5fa;
+    --danger: #f87171;
+    --shadow: 0 18px 50px rgba(2, 6, 23, 0.35);
+    --radius: 24px;
+    --radius-sm: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Tajawal', sans-serif;
+    background:
+        radial-gradient(circle at top right, rgba(214, 175, 85, 0.15), transparent 22%),
+        linear-gradient(180deg, #070b12, #0d1117 45%, #111827);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    letter-spacing: inherit;
+}
+
+.eyebrow,
+.brand-kicker {
+    margin: 0;
+    color: var(--gold);
+    font-size: 0.88rem;
+    letter-spacing: 0.02em;
+}
+
+.subcopy,
+.muted {
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+/* محرك التدوير للحالات الحية صامتة التحديث */
+.fa-spin-slow {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.ghost-btn,
+.primary-btn,
+.secondary-btn {
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.primary-btn {
+    background: var(--gold);
+    color: #070b12;
+}
+
+.primary-btn:hover {
+    background: #eac473;
+    box-shadow: 0 4px 12px rgba(214, 175, 85, 0.2);
+}
